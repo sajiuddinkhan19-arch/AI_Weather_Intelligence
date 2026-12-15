@@ -448,12 +448,11 @@ components.html(
 
 st.caption(
     "Map data © OpenStreetMap contributors | "
-    "Interactive mapping powered by Leaflet."
-)
+    "Interactive mapping powered by Leaflet." )
 streamlit==1.68.0
-pandas==3.1.2
-numpy==2.5.5
-plotly==7.2.0
-requests==2.34.2
+pandas
+numpy
+plotly
+requests
 feedparser
 Pillow
